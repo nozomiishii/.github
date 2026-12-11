@@ -36,7 +36,7 @@
     "@textlint-rule/textlint-rule-no-unmatched-pair": "2.0.4",
     "lefthook": "2.3.1",
     "md-to-pdf": "5.2.5",
-    "oxfmt": "0.81.0",
+    "oxfmt": "0.82.0",
     "sudachi-synonyms-dictionary": "20.0.1",
     "textlint": "16.1.4",
     "textlint-rule-date-weekday-mismatch": "1.1.1",
