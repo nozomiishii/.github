@@ -192,11 +192,11 @@ importers:
         specifier: 2.9.0
         version: 2.9.0(lefthook@2.3.2)
       '@nozomiishii/markdownlint-cli2-config':
-        specifier: 2.8.2
-        version: 2.8.2(supports-color@7.2.0)
+        specifier: 2.9.0
+        version: 2.9.0(supports-color@7.2.0)
       '@nozomiishii/oxfmt-config':
-        specifier: 2.8.2
-        version: 2.8.2(oxfmt@0.82.0)
+        specifier: 2.9.0
+        version: 2.9.0(oxfmt@0.82.0)
       '@nozomiishii/postinstall':
         specifier: 2.9.0
         version: 2.9.0
@@ -404,15 +404,15 @@ packages:
     peerDependencies:
       lefthook: 2.3.2
 
-  '@nozomiishii/markdownlint-cli2-config@2.8.2':
-    resolution: {integrity: sha512-OBL9uIXbNqFojyaknRsRKFnWX/sKu3h2qyWgns47LfOQzA98iA+0glK3lg6dsQe51OMULHrxpoTU+hz7FcJcQw==}
+  '@nozomiishii/markdownlint-cli2-config@2.9.0':
+    resolution: {integrity: sha512-fws1f93svfUX9idCupgSdz+fSBa5WZkf3rN9X6/XJdlYjjJEEk9+0wRgBzrrc+RM3e3/usO3mdTZSX0nbIqC7w==}
     hasBin: true
 
-  '@nozomiishii/oxfmt-config@2.8.2':
-    resolution: {integrity: sha512-EoQEXQcJaMIqilvGX3FpOK4wfMLoKvTwzJlOcLn/jh/LlVD3aMUGtiZtbtK0h7ejcTlVgjst+rZJTU0rqsF9dw==}
+  '@nozomiishii/oxfmt-config@2.9.0':
+    resolution: {integrity: sha512-NBK9vI+TRlCtBIhwe4NOSfpwK7svm6LpuT2a1pFX9zByv3xTgXJ0ngZaW98Erm1TpB7k8CRhVGHF986Lsdj8Eg==}
     hasBin: true
     peerDependencies:
-      oxfmt: 0.80.0
+      oxfmt: 0.82.0
 
   '@nozomiishii/postinstall@2.9.0':
     resolution: {integrity: sha512-crtzWSNKkbdt51c7iRmRRRlnsaBmxPZJfbsQ1tY09oZMeQVRiyZQcwVLyl7TvauTToqFmETzO0gMXOrnO4d82g==}
@@ -2835,13 +2835,13 @@ snapshots:
       git-harvest: 0.3.7
       lefthook: 2.3.2
 
-  '@nozomiishii/markdownlint-cli2-config@2.8.2(supports-color@7.2.0)':
+  '@nozomiishii/markdownlint-cli2-config@2.9.0(supports-color@7.2.0)':
     dependencies:
       markdownlint-cli2: 0.24.2(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@nozomiishii/oxfmt-config@2.8.2(oxfmt@0.82.0)':
+  '@nozomiishii/oxfmt-config@2.9.0(oxfmt@0.82.0)':
     dependencies:
       oxfmt: 0.82.0
 
