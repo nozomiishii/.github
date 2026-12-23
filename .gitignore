@@ -17,4 +17,5 @@ lefthook-local.yaml
 **/.claude/worktrees/
 **/.claude/debug/
 
+# Worktree
 .worktrees/
