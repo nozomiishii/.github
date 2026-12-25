@@ -6,7 +6,6 @@
 
 # 依存パッケージのライフサイクルスクリプトの許可リスト
 allowBuilds:
-  lefthook: false # @nozomiishii/lefthook-config 経由の間接依存のため postinstall を無効化（本体は mise で管理）
   puppeteer: true # md-to-pdf 経由、PDF 生成のヘッドレスブラウザ起動に必要
 
 # transitive dependencyをrootのnode_modulesまで巻き上げる
