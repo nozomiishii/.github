@@ -203,9 +203,6 @@ importers:
       '@textlint-rule/textlint-rule-no-unmatched-pair':
         specifier: 2.0.4
         version: 2.0.4
-      lefthook:
-        specifier: 2.3.3
-        version: 2.3.3
       md-to-pdf:
         specifier: 5.2.5
         version: 5.2.5
