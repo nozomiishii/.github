@@ -23,7 +23,7 @@
     "pdf:cv": "md-to-pdf src/cv/nozomi_ishii_CV.md",
     "pdf:pay": "md-to-pdf src/pay/pay-ja.md",
     "pdf:resume": "md-to-pdf src/resume/resume.md",
-    "remark": "remark --silently-ignore --no-stdout --quiet",
+    "remark": "remark --silently-ignore --no-stdout --quiet --ignore-path .gitignore --ignore-pattern .git",
     "setup": "./scripts/setup.sh"
   },
   "devDependencies": {
