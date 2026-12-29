@@ -6,6 +6,7 @@
 
 # 依存パッケージのライフサイクルスクリプトの許可リスト
 allowBuilds:
+  esbuild: false # @nozomiishii/config → storybook → esbuild | Storybook 共通設定の間接依存として入るだけでこのリポジトリでは使わないため build 不要
   puppeteer: true # md-to-pdf 経由、PDF 生成のヘッドレスブラウザ起動に必要
 
 # transitive dependencyをrootのnode_modulesまで巻き上げる
@@ -23,3 +24,8 @@ savePrefix: ""
 
 # ログ出力形式をカスタマイズ
 reporter: append-only
+
+# ロックファイルから消えたパッケージの許可設定を自動で削除する
+permissions:
+  unused: prune
+  rules: {}
