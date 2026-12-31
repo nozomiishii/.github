@@ -20,7 +20,7 @@
     "format": "pnpm oxfmt . --check",
     "format:fix": "pnpm oxfmt .",
     "oxfmt": "oxfmt",
-    "pdf:cv": "md-to-pdf src/cv/nozomi_ishii_CV.md",
+    "pdf:cv": "md-to-pdf --css 'h1,h2,h3,h4,h5,h6{break-after:avoid}li,tr{break-inside:avoid}' src/cv/nozomi_ishii_CV.md",
     "pdf:pay": "md-to-pdf src/pay/pay-ja.md",
     "pdf:resume": "md-to-pdf src/resume/resume.md",
     "remark": "remark --silently-ignore --no-stdout --quiet --ignore-path .gitignore --ignore-pattern .git",

@@ -16,7 +16,7 @@
 
 得意なのは、仕組みで品質を守る開発環境づくりです。ドキュメントは想定より読まれない、人為的なミスは避けられない、という実体験から、CI/CDやLint、テスト自動化、IaCによる環境再現を整備し、手動作業に頼らずに品質を保てる体制を設計してきました。過去のプロジェクトでは、4人が1日かけていた手動テストを30分の自動テストに置き換えています。
 
-現在は個人プロダクトとOSSの開発を通じて、AIエージェントの運用整備、Cloudflare Workers・OpenTofuによる自動運用、マルチプラットフォーム開発を実践しています。
+現在は個人プロダクトとOSSの開発を通じて、AIエージェントの運用整備、Cloudflare Workers・OpenTofuによる自動運用、開発基盤の標準化を実践しています。
 
 これからも、電子工学からプロダクトデザインまでコンピューターにまつわる領域を幅広く学びながら、ものづくりを続けていきます。
 
@@ -40,7 +40,7 @@ Capacitor | Electron | SwiftUI | WXT | Expo
 
 ### ミドルウェア
 
-PostgreSQL | SQLite | Cloudflare D1 | Cloudflare R2
+PostgreSQL | SQLite | Cloudflare D1
 
 ### モニタリング
 
@@ -52,7 +52,7 @@ Claude Code | Codex | Cursor
 
 ### 技術系その他（CI、検索エンジン、コード管理）
 
-GitHub Actions | Renovate | release-please | OpenTofu | AWS | GCP | Cloudflare Workers | Cloudflare Access | Vercel | Docker | mise | Stripe | RevenueCat
+GitHub Actions | Renovate | release-please | OpenTofu | AWS | GCP | Cloudflare Workers | Cloudflare Access | Vercel | Docker | mise | Stripe
 
 ### デザイン
 
@@ -74,33 +74,29 @@ Linear
 - GitHub Actions・Renovate・release-pleaseを用いたCI/CDとリリース自動化
 - Playwright・Vitest・Storybook・Chromaticを用いた自動テスト（単体・コンポーネント・E2E・VRT・アクセシビリティ）の整備
 - OpenTofu・Cloudflare・1PasswordによるIaCと運用セキュリティ設計
-- 単一コードベースでのマルチプラットフォーム設計開発
 - React・TypeScriptによるコンポーネント設計と共通ライブラリ・デザイントークン構築
 - ESLint・Oxfmt・Lefthook・miseによる開発標準化とMonorepo開発
 - アクセシビリティに配慮したUI設計と多言語化
 
 ## 主な業務経歴
 
-### 個人プロダクト開発 (2025 年 5 月 〜 現在)
+### 個人開発 (2025 年 5 月 〜 現在)
 
-#### 【担当業務】プロダクト企画/マルチプラットフォーム開発/AIエージェント基盤設計/IaC・CI基盤構築
+#### 【担当業務】Webアプリケーション開発/ブラウザ拡張開発/AIエージェント基盤設計/IaC・CI基盤構築
 
-- TanStack Start SPA・Cloudflare Workers・Capacitor・ElectronによるWeb・iOS・macOS共通UI構成の設計
-- ブラウザ完結型のダンス振り付け解析アプリケーション開発（ffmpeg.wasm・MediaPipe・Web Audio API・IndexedDB）
-- 分散学習と発音評価を備えた語学学習アプリケーション開発（Azure Speech SDK）
-- YouTubeカスタマイズ向けブラウザ拡張開発（WXT・React）
-- Better Auth・Stripe・RevenueCatによる認証（Passkey・OAuth・Magic Link）・課金・日次Cron突合・Sentry監視の実装
-- 個人サイト[nozomiishii.dev](https://nozomiishii.dev)の構築（React Three Fiber・GSAP・p5.js）
-- フルスタック標準テンプレートの構築（Better Auth・Paraglide JS・Storybook VRT・`@storybook/addon-a11y`・Playwright E2E）
+- 個人サイト[nozomiishii.dev](https://nozomiishii.dev)の構築（TanStack Start・Cloudflare Workers・React Three Fiber・GSAP・p5.js）
+- フルスタック標準テンプレートの構築（Better Auth・D1・Drizzle ORM・Paraglide JS・Storybook VRT・`@storybook/addon-a11y`・Playwright E2E）
+- Better Auth（Passkey・OAuth・Magic Link・OAuth Proxy）とCloudflare Email Sendingを用いた認証機能の設計・実装
+- YouTubeカスタマイズ向けブラウザ拡張開発（WXT・React・Playwright）
 - Claude Code・Codexを並行運用する開発指針・場面別ガイド・スキル・定期実行の整備
-- 食事記録・好み管理・飲食店検索を提供する個人向けRemote MCPサーバー開発（Cloudflare Agents SDK・Hono・D1）
+- 食事記録・好み管理・飲食店検索を提供する個人向けRemote MCPサーバー開発（Cloudflare Workers・Cloudflare Agents SDK・Hono・D1）
 - OpenTofu・1Password CLI・self-hosted runnerを用いたCloudflare・AWS・GCP・GitHubのIaC構築（state暗号化、予算上限、リポジトリ設定管理）
 
-前案件の区切りを機に個人プロダクト開発へ注力し、アイデア検証からリリース・監視まで一貫して手掛けています。認証・E2Eテスト・VRT・アクセシビリティ検証まで組み込んだ標準テンプレートと共有設定（`@nozomiishii/config`）を切り出すことで、個人でも同じ品質基準のまま新プロダクトを立ち上げられるようにしました。
+前案件の区切りを機に個人開発と開発基盤づくりへ注力し、Webアプリケーション・ブラウザ拡張のほか、CLIやmacOSネイティブアプリケーション（詳細は「公開OSS」参照）まで設計から配布・運用を一貫して手掛けています。認証・DB・多言語化・自動テストを組み込んだ標準テンプレートと共有設定（`@nozomiishii/config`）を整備し、同じ品質基準のまま新プロダクトを立ち上げられるようにしました。
 
-マルチプラットフォーム構成では、Web・iOS・macOSのUIを単一ソースへ集約し、プラットフォームごとの重複実装を避けました。ダンス振り付け解析アプリケーションでは、動画の著作権やインフラ費用の課題を避けるため、動画をサーバーへ送信せず、音声抽出・ビート検出・姿勢解析をブラウザ端末内だけで完結させています。課金機能はWebのStripeとiOSのRevenueCatを統一インターフェースで抽象化し、日次Cronで課金状態のずれを検知します。
+開発運用では、複数のAIエージェントを並行稼働させても品質を保てるよう運用環境を整備し、食事記録や飲食店検索を特定のエージェントに依存せず読み書きできるRemote MCPサーバーも構築しました。
 
-開発運用では、複数のAIエージェントを並行稼働させても品質を保てるよう、開発指針・場面別ガイド・スキル・定期実行を整備しました。OpenTofuのstate暗号化、シークレットをリポジトリに置かず1Password CLI経由で注入する運用、Pull RequestごとのCloudflare Access保護付きプレビュー生成とクローズ時削除を取り入れ、手動デプロイを廃止してCIからの自動デプロイに統一することで、個人リポジトリ群を安全に保守しています。
+インフラ面ではOpenTofuのstate暗号化、シークレットをリポジトリに置かず1Password CLI経由で注入する運用、Pull RequestごとのCloudflare Access保護付きプレビュー生成とクローズ時削除を取り入れ、手動デプロイを廃止してCIからの自動デプロイに統一することで、個人リポジトリ群を安全に保守しています。
 
 ### 企業や自治体のCO2排出量の可視化や削減を支援するサービスプラットフォーム開発 (2024 年 5 月 〜 2025 年 4 月)
 
