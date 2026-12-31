@@ -6,14 +6,17 @@
 | ------ | -------------------------------- |
 | 名前   | 石井　希                         |
 | GitHub | <https://github.com/nozomiishii> |
+| Web    | <https://nozomiishii.dev>        |
 
 ## 概要
 
 ものづくりが好きです。作ったプロダクトでだれかの生活が豊かになったり、遊んでもらえたりしたら幸せです。アイデアの発想から実装、ユーザーに届けるまでの全てを楽しみながら開発しています。
 
-フロントエンドを軸に、バックエンドやモバイルも含めて、新規立ち上げから保守運用まで幅広いフェーズを経験してきました。チームリーダーとして、進捗管理・コードレビュー・技術指導を担った経験もあります。
+フロントエンドを軸に、バックエンド・モバイル・macOSネイティブ・ブラウザ拡張・IaCまで手掛け、新規立ち上げから保守運用まで幅広いフェーズを経験してきました。チームリーダーとして進捗管理・コードレビュー・技術指導を担った経験もあります。
 
-得意なのは、仕組みで品質を守る開発環境づくりです。ドキュメントは想定より読まれない、人為的なミスは避けられない、という実体験から、CI/CDやLint、コンポーネントテスト・E2Eテストの自動化を整備し、手動作業に頼らずに品質を保てる環境を設計してきました。過去のプロジェクトでは、4人が1日かけていた手動テストを30分の自動テストに置き換えています。
+得意なのは、仕組みで品質を守る開発環境づくりです。ドキュメントは想定より読まれない、人為的なミスは避けられない、という実体験から、CI/CDやLint、テスト自動化、IaCによる環境再現を整備し、手動作業に頼らずに品質を保てる体制を設計してきました。過去のプロジェクトでは、4人が1日かけていた手動テストを30分の自動テストに置き換えています。
+
+現在は個人プロダクトとOSSの開発を通じて、AIエージェントの運用整備、Cloudflare Workers・OpenTofuによる自動運用、開発基盤の標準化を実践しています。
 
 これからも、電子工学からプロダクトデザインまでコンピューターにまつわる領域を幅広く学びながら、ものづくりを続けていきます。
 
@@ -21,23 +24,23 @@
 
 ### プログラミング言語
 
-TypeScript | Rust
+TypeScript | Swift | Rust
 
 ### フロントエンドフレームワーク・ライブラリ
 
-Next.js | TanStack Start | TailwindCSS | Storybook | ESLint | Prettier | Lefthook | pnpm | GSAP | React Three Fiber | p5.js | Playwright | Vitest
+Next.js | TanStack Start | React | Vite | Tailwind CSS | Storybook | Chromatic | ESLint | Oxfmt | Lefthook | pnpm | Turborepo | Paraglide JS | Zod | Orval | GSAP | React Three Fiber | p5.js | Playwright | Vitest | MSW
 
 ### バックエンドフレームワーク・ライブラリ
 
-Hono | Drizzle ORM | Better Auth | Bun | OpenAPI | GraphQL | gRPC
+Hono | Drizzle ORM | Better Auth | Cloudflare Agents SDK | MCP | Bun | OpenAPI | GraphQL | gRPC
 
 ### モバイルフレームワーク・ライブラリ
 
-Expo | Capacitor | Electron | WXT
+Capacitor | Electron | SwiftUI | WXT | Expo
 
 ### ミドルウェア
 
-PostgreSQL | SQLite
+PostgreSQL | SQLite | Cloudflare D1
 
 ### モニタリング
 
@@ -49,7 +52,7 @@ Claude Code | Codex | Cursor
 
 ### 技術系その他（CI、検索エンジン、コード管理）
 
-GitHub Actions | Renovate | release-please | Vercel | Docker | loudflare Workers | OpenTofu | Stripe | Cloudflare
+GitHub Actions | Renovate | release-please | OpenTofu | AWS | GCP | Cloudflare Workers | Cloudflare Access | Vercel | Docker | mise | Stripe
 
 ### デザイン
 
@@ -67,111 +70,126 @@ Linear
 
 ## 強みが発揮されやすい業務
 
-- React Component設計開発
-- LinterやFormatterの導入
-- PlaywrightでのE2Eテスト導入自動化
-- Vitestを使った単体テスト導入自動化
-- StorybookでのUIカタログ、コンポーネントテスト作成自動化
-- GitHub ActionsでのCI/CDの導入
-- Monorepo開発
-- アクセシビリティに配慮した設計
-- 多言語化
+- AIエージェント開発の品質と再現性を保つ運用設計
+- GitHub Actions・Renovate・release-pleaseを用いたCI/CDとリリース自動化
+- Playwright・Vitest・Storybook・Chromaticを用いた自動テスト（単体・コンポーネント・E2E・VRT・アクセシビリティ）の整備
+- OpenTofu・Cloudflare・1PasswordによるIaCと運用セキュリティ設計
+- React・TypeScriptによるコンポーネント設計と共通ライブラリ・デザイントークン構築
+- ESLint・Oxfmt・Lefthook・miseによる開発標準化とMonorepo開発
+- アクセシビリティに配慮したUI設計と多言語化
 
 ## 主な業務経歴
 
-### 企業や自治体のCO2排出量の可視化や削減を支援するサービスプラットフォーム開発 (2024 年 5 月 〜　2025 年 4 月)
+### 個人開発 (2025 年 5 月 〜 現在)
+
+#### 【担当業務】Webアプリケーション開発/ブラウザ拡張開発/AIエージェント基盤設計/IaC・CI基盤構築
+
+- フルスタック標準テンプレートの構築（TanStack Start・Cloudflare Workers・Better Auth・D1・Drizzle ORM・Paraglide JS・Storybook VRT・`@storybook/addon-a11y`・Playwright E2E）
+- Better Auth（Passkey・OAuth・Magic Link・OAuth Proxy）とCloudflare Email Sendingを用いた認証機能の設計・実装
+- YouTubeカスタマイズ向けブラウザ拡張開発（WXT・React・Playwright）
+- Claude Code・Codexを並行運用する開発指針・場面別ガイド・スキル・定期実行の整備
+- 食事記録・好み管理・飲食店検索を提供する個人向けRemote MCPサーバー開発（Cloudflare Workers・Cloudflare Agents SDK・Hono・D1）
+- OpenTofu・1Password CLI・self-hosted runnerを用いたCloudflare・AWS・GCP・GitHubのIaC構築（state暗号化、予算上限、リポジトリ設定管理）
+
+前案件の区切りを機に個人開発と開発基盤づくりへ注力し、Webアプリケーション・ブラウザ拡張のほか、CLIやmacOSネイティブアプリケーションまで設計から配布・運用を一貫して手掛けています。認証・DB・多言語化・自動テストを組み込んだ標準テンプレートと共有設定（`@nozomiishii/config`）を整備し、同じ品質基準のまま新プロダクトを立ち上げられるようにしました。
+
+開発運用では、複数のAIエージェントを並行稼働させても品質を保てるよう運用環境を整備し、食事記録や飲食店検索を特定のエージェントに依存せず読み書きできるRemote MCPサーバーも構築しました。
+
+インフラ面ではOpenTofuのstate暗号化、シークレットをリポジトリに置かず1Password CLI経由で注入する運用、Pull RequestごとのCloudflare Access保護付きプレビュー生成とクローズ時削除を取り入れ、手動デプロイを廃止してCIからの自動デプロイに統一することで、個人リポジトリ群を安全に保守しています。
+
+### 企業や自治体のCO2排出量の可視化や削減を支援するサービスプラットフォーム開発 (2024 年 5 月 〜 2025 年 4 月)
 
 #### 【担当業務】新規アプリケーション開発/開発環境構築/フロントエンド開発/現行機能の保守運用
 
-- Next.js 16 App Routerを使用したアプリケーション開発
-- Cursor、Claude Codeを活用したAI支援開発環境の設計・運用・チームへの展開
-- ChromaticでのVRT、PlaywrightによるコンポーネントテストとE2Eテストの自動化
-- 複数プロジェクトで横断的に利用する社内UIライブラリの開発
-- OpenAPIを元にしたコードの自動生成
-- React Server Componentsに対応したi18n環境の構築
+- Next.js 15 App Router・Turborepo・pnpmによるMonorepoアプリケーション開発
+- Cursor・Claude Codeを活用したAI支援開発の設計とチーム展開
+- Vitestの単体テスト、ChromaticのVRT、Playwrightのコンポーネント・E2Eテスト自動化（CI並列実行・権限別シナリオ）
+- 社内UIライブラリの開発とrelease-pleaseによる配布自動化
+- OpenAPI・Orvalによるコード自動生成とMSWを活用したテスト環境整備
+- React Server Componentsの動作仕様を踏まえたi18n基盤構築と翻訳キー差分検査
 - zxを使ったタスク自動化
-- Sentryでの監視環境の構築
+- Sentry監視の導入（リリース連携・機密値マスク設定）
 
-新規アプリケーションの設計・開発をフロントエンドの立場で主導しつつ、現行アプリケーションの保守運用も並行して担当しています。新規開発ではNext.js 16 App Routerを採用し、OpenAPIを起点としたコード自動生成でバックエンドチームとの並行開発を実現しました。
-CursorやClaude Codeを開発プロセスに導入し、ルールファイルやプロンプトの設計と継続的なメンテナンスを通じて、AI支援開発の品質と再現性を担保する仕組みをチーム全体に展開しました。単体テスト・コンポーネントテスト・E2Eテストの3層で設計意図との整合性を検証し続けることで、AI生成コードを含めても堅牢さを保てる開発体制にしています。
-このほか、React Server Componentsの制約を考慮したi18n基盤の設計、複数プロジェクトで横断的に使える社内UIライブラリの開発、Sentryによる監視体制の構築を担当しました。
+新規アプリケーションの設計・開発をフロントエンドの立場で主導しつつ、現行アプリケーションの保守運用も担当しました。スキーマファーストのコード自動生成を起点にバックエンドチームとの並行開発を進め、複数プロジェクト横断の社内UIライブラリと監視運用まで一貫して整えました。
 
-### 銀行業界向けデジタルインフラ新規開発 (2023 年 5 月 〜　2024 年 4 月)
+AI支援開発では、設定ファイルとプロンプトを継続的に保守し、誰が使っても再現性高く開発できるようチームへ展開しました。単体テスト・コンポーネントテスト・E2Eテストの3層で仕様どおりに動作することを検証し、AI生成コードを含めても品質を保てる開発体制にしました。
+
+### 銀行業界向けデジタルインフラ新規開発 (2023 年 5 月 〜 2024 年 4 月)
 
 #### 【担当業務】開発環境構築/フロントエンド開発/社内共通ライブラリ開発
 
 - Next.js 14 App Routerを使用したアプリケーション開発
-- pnpm、Turborepoを使用したMonorepo開発
+- pnpm・Turborepoを使用したMonorepo開発
 - Storybookを使用したUIカタログ作成
 - Figmaからのデザイントークン自動生成
-- MSWとStorybookを使用したRSC対応のコンポーネントテスト環境、PlaywrightでのE2E環境の構築
+- Storybook・MSWによるRSCコンポーネントテスト環境とPlaywrightによるE2Eテスト環境の構築
 - Lint設定やコンポーネントを再利用するための社内共通ライブラリ開発
 
-銀行業務という厳格な要件のもと、社内プロジェクト間の齟齬を最小限に抑えるため、設定の共通化と自動化に注力しました。ほぼ全てのコンポーネントと関数にテストを整備してCIで自動実行する体制を確立し、高い品質と効率的な開発プロセスを両立させました。scaffdogを利用して、テンプレートからすぐにコードを書き始められる仕組みも整えています。
+銀行業務という厳格な要件のもと、社内プロジェクト間の認識のずれや実装のばらつきを抑えるため、設定の共通化と自動化に注力しました。ほぼ全てのコンポーネントと関数にテストを整備してCIで自動実行する体制を確立し、高い品質と効率的な開発プロセスを両立させました。scaffdogを利用して、テンプレートからすぐにコードを書き始められる仕組みも整えました。
 デザイナーやエンジニアリングマネージャーと密に連携し、Figmaからのデザイントークン生成を自動化しました。Storybookでのコンポーネント可視化とあわせて、プロジェクト間で一貫したUIを効率よく開発できる基盤を構築しました。
 
-### 製造業受発注プラットフォーム開発　(2022 年 10 月 〜 2023 年 3 月)
+### 製造業受発注プラットフォーム開発 (2022 年 10 月 〜 2023 年 3 月)
 
-#### 【担当業務】開発環境構築/フロントエンド開発/BFF 開発/バックエンド開発/現行機能の保守運用
+#### 【担当業務】開発環境構築/フロントエンド開発/BFF開発/バックエンド開発/現行機能の保守運用
 
 - Next.jsを使用したアプリケーション開発、保守運用
 - NestJSを使用したREST API、GraphQL、gRPC開発、保守運用
 - Rustを使用したgRPC開発、保守運用
-- Yarn Workspaces、Lernaを使用したMonorepo開発
+- Yarn Workspaces・Lernaを使用したMonorepo開発
 - DDDでのバックエンド開発
 - Playwrightを使用したE2Eテストの自動化
 - Storybookを使用したUIカタログ、コンポーネントテスト作成
 
 リリースからわずか2ヶ月後、開発環境がまだ整っていない時期に参画しました。CIの最適化、Git hooksの導入、Zodによるスキーマバリデーションなどを提案・実施し、開発者が効率よく作業できる環境を立て直しました。
-E2EテストへのPlaywright導入を提案し、設計から知見の共有までリードした結果、4人が1日かけていた手動テストを30分で完了できるようになりました。Storybookを軸にしたコンポーネント開発とUnit Test・Component Testの強化により、リファクタリングや修正を迅速に行える設計基盤も確立しています。
+E2EテストへのPlaywright導入を提案し、設計から知見の共有までリードした結果、4人が1日かけていた手動テストを30分で完了できるようになりました。Storybookを軸にしたコンポーネント開発と単体テスト・コンポーネントテストの強化により、リファクタリングや修正を迅速に行える設計基盤も確立しました。
 実装以外でも要件定義と仕様作成に責任を持ち、エンドユーザーからのフィードバックを活かしながら開発を進めました。
 
-### NFTマーケットの新規開発　(2022 年 3 月 〜 2022 年 7 月)
+### NFTマーケットの新規開発 (2022 年 3 月 〜 2022 年 7 月)
 
-#### 【担当業務】フロントエンド開発/API 設計/チームリーダー
+#### 【担当業務】フロントエンド開発/API設計/チームリーダー
 
-- Next.js、Reactを使用したアプリケーション開発
+- Next.js・Reactを使用したアプリケーション開発
 - Turborepoを使用したMonorepo開発
 - OpenAPIを使用したAPI設計
-- TailwindCSSの導入
-- SWR、Recoilを使用した状態管理
+- Tailwind CSSの導入
+- SWR・Recoilを使用した状態管理
 - チームリーダーとして他のプロジェクトとの進捗共有、API設計のレビュー
 
 新規プロジェクトの立ち上げから参画し、リモート主体で業務委託メンバーが半数を占めるチームをリーダーとしてまとめました。
 メンバーの交代や新規参入が多い前提に立ち、開発環境の初期設定をスクリプト化して、コマンド1つで開発を始められるようにしました。OpenAPIを用いたスキーマファーストの設計でバックエンドとの並行開発を可能にし、LintとFormatterをCIに組み込むことで、担当者が入れ替わってもコード品質を保てる環境を確立しました。
-Recoil、SWR、Turborepoといった未経験の技術スタックも短期間で習得し、効率的な実装につなげています。
+Recoil、SWR、Turborepoといった未経験の技術スタックも短期間で習得し、効率的な実装につなげました。
 
-### 通話サービス系スタートアップの新規開発　(2021 年 4 月 〜 2022 年 1 月)
+### 通話サービス系スタートアップの新規開発 (2021 年 4 月 〜 2022 年 1 月)
 
-#### 【担当業務】アーキテクチャ設計/API 開発/DevOps 基盤構築/チームマネジメント/フロントエンド開発
+#### 【担当業務】アーキテクチャ設計/API開発/DevOps基盤構築/チームマネジメント/フロントエンド開発
 
 - Nxを使用したMonorepo開発
-- NestJS、Postgres、OpenAPIを使用したSchema FirstでのREST API設計、開発
-- Jest、Cypress、Docker、GitHub Actions、Cloud Runを使用したCI/CD構築
+- NestJS・PostgreSQL・OpenAPIを使用したスキーマファーストでのREST API設計、開発
+- Jest・Cypress・Docker・GitHub Actions・Cloud Runを使用したCI/CD構築
 - プロジェクトの進捗管理
-- Next.js、Vercelを使用したSSRアプリケーション開発
-- Agora、SocketIOを使用した通話機能開発
-- TailwindCSSの導入、技術指導
-- Vercel、AWSからGCPへの移行
+- Next.js・Vercelを使用したSSRアプリケーション開発
+- Agora・Socket.IOを使用した通話機能開発
+- Tailwind CSSの導入、技術指導
+- Vercel・AWSからGCPへの移行
 - GCPでのアプリケーション導入、運用
 - Framer Motionを使用したアニメーション実装
 
-事業の立ち上げから参画し、アーキテクチャ設計、社内外エンジニアチームのマネジメント、技術未経験者への指導までを担いました。多岐にわたる機能要望に対して、リソース制約とユーザーニーズを照らし合わせて通話機能を中心に要件と技術選定を絞り込み、期限内のリリースを実現しました。
-OpenAPIから型定義ライブラリを自動生成してフロントエンドとバックエンドの連携を確立し、型の不整合リスクを抑えながらフロントエンドが独立して開発できる体制を整えました。APIドキュメントとER図も自動生成し、チームが拡大しても情報が属人化しない仕組みを構築しています。
-CSSの開発アプローチはCSS Modules、styled-components、Emotion、TailwindCSSを比較検討し、開発速度とコードの統一性からTailwindCSSを採用しました。勉強会を主催し、チーム全体への浸透も図りました。
+事業の立ち上げから参画し、アーキテクチャ設計、社内外エンジニアチームのマネジメント、技術未経験者への指導までを担いました。多岐にわたる機能要望に対して、開発リソースとユーザーニーズを照らし合わせて通話機能を中心に要件と技術選定を絞り込み、期限内のリリースを実現しました。
+OpenAPIから型定義ライブラリを自動生成してフロントエンドとバックエンドの連携を確立し、型の不整合リスクを抑えながらフロントエンドが独立して開発できる体制を整えました。APIドキュメントとER図も自動生成し、チームが拡大しても仕様が属人化しない仕組みを構築しました。
+CSSの開発アプローチはCSS Modules、styled-components、Emotion、Tailwind CSSを比較検討し、開発速度とコードの統一性からTailwind CSSを採用しました。勉強会を主催し、チーム全体への浸透も図りました。
 
-### クラウドファンディングリターン管理アプリケーション開発　(2021 年 6 月)
+### クラウドファンディングリターン管理アプリケーション開発 (2021 年 6 月)
 
-#### 【担当業務】PWA での Web アプリケーション制作
+#### 【担当業務】PWAでのWebアプリケーション制作
 
-- Heroku、Postgresを使用したデータベース構築
+- Heroku・PostgreSQLを使用したデータベース構築
 - Next.jsを使用したSSRアプリケーションを開発、PWA化
 - GSAPを使用したアニメーション実装
 
 2週間という短い納期の中で、クライアント企業と直接やり取りしながら、要件定義から設計、実装、納品までを1人で完遂しました。
-利用ユーザーが限られる業務アプリケーションのため、運用コストを最小限に抑える技術選定を行いました。短期間ながらGSAPで高品質なアニメーションを実装し、ユーザー体験にもこだわっています。
+利用ユーザーが限られる業務アプリケーションのため、運用コストを最小限に抑える技術選定を行いました。短期間ながらGSAPで高品質なアニメーションを実装し、ユーザー体験にもこだわりました。
 
-### スマートロック/不動産管理アプリケーション開発　(2020 年 6 月 〜 2021 年 3 月)
+### スマートロック/不動産管理アプリケーション開発 (2020 年 6 月 〜 2021 年 3 月)
 
 #### 【担当業務】自律分散型システムを用いた新規機能開発/現行機能の保守運用
 
@@ -180,7 +198,7 @@ CSSの開発アプローチはCSS Modules、styled-components、Emotion、Tailwi
 - Swiftを使用したiOS開発
 - Expressを使用したREST API開発
 - Firebaseを使用したアプリケーションの保守運用
-- Cloud Functionsを使用したサーバレスアプリケーション実装
+- Cloud Functionsを使用したサーバーレスアプリケーション実装
 - GCPでのアプリケーション監視
 - Sentryでのアプリケーション監視
 
@@ -188,7 +206,7 @@ CSSの開発アプローチはCSS Modules、styled-components、Emotion、Tailwi
 B2C向けアプリケーションにとどまらず、B2B向けの不動産管理アプリケーションや社内システムも開発しました。社内システムでは、広告部門が独立してキャンペーン通知を操作できるようにし、UI/UXにはスキューモーフィズムのデザインを採用しました。
 コンポーネントのモジュール化とStorybookによる可視化で社内プロジェクト間の再利用性を高め、開発速度の向上につなげました。
 
-### Apple Japan合同会社　(2018 年 11 月 〜 2020 年 4 月)
+### Apple Japan合同会社 (2018 年 11 月 〜 2020 年 4 月)
 
 #### 【担当業務】Genius BarにてiOSデバイスのトラブルシューティング
 
