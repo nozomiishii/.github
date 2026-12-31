@@ -91,7 +91,7 @@ Linear
 - 食事記録・好み管理・飲食店検索を提供する個人向けRemote MCPサーバー開発（Cloudflare Workers・Cloudflare Agents SDK・Hono・D1）
 - OpenTofu・1Password CLI・self-hosted runnerを用いたCloudflare・AWS・GCP・GitHubのIaC構築（state暗号化、予算上限、リポジトリ設定管理）
 
-前案件の区切りを機に個人開発と開発基盤づくりへ注力し、Webアプリケーション・ブラウザ拡張のほか、CLIやmacOSネイティブアプリケーション（詳細は「公開OSS」参照）まで設計から配布・運用を一貫して手掛けています。認証・DB・多言語化・自動テストを組み込んだ標準テンプレートと共有設定（`@nozomiishii/config`）を整備し、同じ品質基準のまま新プロダクトを立ち上げられるようにしました。
+前案件の区切りを機に個人開発と開発基盤づくりへ注力し、Webアプリケーション・ブラウザ拡張のほか、CLIやmacOSネイティブアプリケーションまで設計から配布・運用を一貫して手掛けています。認証・DB・多言語化・自動テストを組み込んだ標準テンプレートと共有設定（`@nozomiishii/config`）を整備し、同じ品質基準のまま新プロダクトを立ち上げられるようにしました。
 
 開発運用では、複数のAIエージェントを並行稼働させても品質を保てるよう運用環境を整備し、食事記録や飲食店検索を特定のエージェントに依存せず読み書きできるRemote MCPサーバーも構築しました。
 
@@ -213,28 +213,3 @@ B2C向けアプリケーションにとどまらず、B2B向けの不動産管�
 Genius BarでiOSデバイスのトラブルシューティングサポートを担当しました。商業導入の獲得に向けたセールス活動では、月間業績で全国1位を達成しています。
 教育プログラム「Apple Camp」では、Spheroを用いた小学生向けのプログラミング教育をサポートしました。
 エンジニアリング職ではありませんが、製品のエンドユーザーと直接向き合って得た知見は、現在のプロダクト開発にも活きています。
-
-## 公開OSS
-
-設計・開発からCI/CD、配布自動化、継続保守まで手掛けている公開リポジトリです。
-
-- [Brooklyn](https://github.com/nozomiishii/Brooklyn): Apple Silicon向けmacOSスクリーンセーバー（Swift 6・SwiftUI・XcodeGen）
-  - ScreenSaver App Extension構成、Apple純正CLIでの署名・公証CI、[homebrew-tap](https://github.com/nozomiishii/homebrew-tap)自動更新
-- [git-harvest](https://github.com/nozomiishii/git-harvest): AIエージェント開発で増えるGitブランチ・worktreeの整理CLI（TypeScript・Vitest）
-  - 稼働中エージェントのworktree保護
-- [pm](https://github.com/nozomiishii/pm): Visual Studio Code Project Manager連携のプロジェクト切替CLI・Raycast拡張（TypeScript・fzf・Raycast）
-  - macOS・Linux向け単体バイナリの自動配布
-- [@nozomiishii/config](https://github.com/nozomiishii/config): ESLint・Oxfmt・remark・Storybook・Vitestの共有設定パッケージ（TypeScript・GitHub Actions・Fumadocs）
-  - a11y・VRT検証を含むReusable Workflow、AI導入スキル、[公式ドキュメント](https://config.nozomiishii.dev)の公開
-- [design](https://github.com/nozomiishii/design): DTCG 2025.10準拠でFigma VariablesとTailwind CSS v4を同期するデザイントークン基盤（Terrazzo・TypeScript・Zod）
-- [renovate](https://github.com/nozomiishii/renovate): 公開経過日数制限・SHA固定・devEngines追跡を組み込んだサプライチェーン対策プリセット（Renovate・JSONata）
-- [dotfiles](https://github.com/nozomiishii/dotfiles): mise統合によるmacOS開発環境とAIエージェント設定の再現自動化（mise・zsh・macOS）
-
-### 外部OSSへの貢献
-
-2026年にマージされた外部OSSへの主なPull Requestです。
-
-- [SchemaStore/schemastore#5512](https://github.com/SchemaStore/schemastore/pull/5512): `pnpm-workspace.yaml`スキーマへの`reporter`プロパティの追加
-- [secretlint/secretlint#1511](https://github.com/secretlint/secretlint/pull/1511): DockerイメージへのOCIソースラベルの追加
-- [vscode-icons/vscode-icons#4031](https://github.com/vscode-icons/vscode-icons/pull/4031)・[#4117](https://github.com/vscode-icons/vscode-icons/pull/4117): `.opentofu-version`および`devenv`アイコンの追加
-- [buo/homebrew-cask-upgrade#314](https://github.com/buo/homebrew-cask-upgrade/pull/314): サードパーティtap由来Caskの名前衝突バグの修正
