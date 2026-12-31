@@ -84,8 +84,7 @@ Linear
 
 #### 【担当業務】Webアプリケーション開発/ブラウザ拡張開発/AIエージェント基盤設計/IaC・CI基盤構築
 
-- 個人サイト[nozomiishii.dev](https://nozomiishii.dev)の構築（TanStack Start・Cloudflare Workers・React Three Fiber・GSAP・p5.js）
-- フルスタック標準テンプレートの構築（Better Auth・D1・Drizzle ORM・Paraglide JS・Storybook VRT・`@storybook/addon-a11y`・Playwright E2E）
+- フルスタック標準テンプレートの構築（TanStack Start・Cloudflare Workers・Better Auth・D1・Drizzle ORM・Paraglide JS・Storybook VRT・`@storybook/addon-a11y`・Playwright E2E）
 - Better Auth（Passkey・OAuth・Magic Link・OAuth Proxy）とCloudflare Email Sendingを用いた認証機能の設計・実装
 - YouTubeカスタマイズ向けブラウザ拡張開発（WXT・React・Playwright）
 - Claude Code・Codexを並行運用する開発指針・場面別ガイド・スキル・定期実行の整備
