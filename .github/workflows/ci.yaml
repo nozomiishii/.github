@@ -21,7 +21,7 @@ jobs:
       contents: read # required by actions/checkout to fetch repository code
       pull-requests: read # required by dorny/paths-filter to read PR diff
     outputs:
-      format: ${{ steps.changes.outputs.format }}
+      src: ${{ steps.changes.outputs.src }}
     steps:
       - name: Checkout code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -33,14 +33,14 @@ jobs:
         with:
           predicate-quantifier: every
           filters: |
-            format:
+            src:
               - '**'
               - '!**/*.md'
               - '!**/*.pdf'
 
   format:
     needs: changes
-    if: needs.changes.outputs.format == 'true'
+    if: needs.changes.outputs.src == 'true'
     runs-on: ubuntu-slim
     timeout-minutes: 10
     permissions:
